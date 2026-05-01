@@ -1,0 +1,114 @@
+/* Custom Variables for a clean look */
+:root {
+  --border: #333;
+  --accent: #646cff;
+  --accent-bg: #f9f9f9;
+  --text-h: #213547;
+  --shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* 1. Main Container (The Box from your Mock-up) */
+.app-container {
+  max-width: 500px;
+  margin: 40px auto;
+  border: 2px solid var(--border);
+  background-color: white;
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  box-shadow: var(--shadow);
+}
+
+/* 2. Header Style */
+.main-header {
+  text-align: center;
+  border-bottom: 2px solid var(--border);
+  padding: 10px;
+}
+
+.main-header h1 {
+  font-size: 1.5rem;
+  color: var(--text-h);
+}
+
+/* 3. Display Area (Search and List) */
+#center {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* 4. Form and Search Inputs (Based on your .counter styles) */
+input[type="text"], 
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  box-sizing: border-box; /* Crucial for layout */
+  font-size: 14px;
+}
+
+button {
+  cursor: pointer;
+  font-size: 16px;
+  padding: 8px 16px;
+  border-radius: 5px;
+  background: var(--accent-bg);
+  border: 1px solid var(--border);
+  transition: all 0.3s;
+}
+
+button:hover {
+  background: var(--accent);
+  color: white;
+}
+
+/* 5. Project Items (The List in your Mock-up) */
+.project-list {
+  margin-top: 10px;
+}
+
+.project-item {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--border);
+  padding: 15px;
+  margin-bottom: 12px;
+  gap: 15px;
+}
+
+.item-icon {
+  flex-shrink: 0;
+  width: 60px;
+  height: 60px;
+  border: 1px solid var(--border);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.item-details h3 {
+  margin: 0 0 5px 0;
+  font-size: 1.1rem;
+}
+
+.item-details p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+ /* 6. Responsive design (@media) from your code */
+@media (max-width: 1024px) {
+  .app-container {
+    max-width: 90%;
+    margin: 20px auto;
+  }
+  
+  #center {
+    padding: 16px;
+    gap: 15px;
+  }
+}
